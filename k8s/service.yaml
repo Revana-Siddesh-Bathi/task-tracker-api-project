@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: task-tracker-service
+  labels:
+    app: task-tracker-app
+    version: v1
+    env: dev
+spec:
+  selector:
+    app: task-tracker-app
+    version: v1
+    env: dev
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8080
+  type: NodePort
