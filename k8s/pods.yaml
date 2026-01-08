@@ -9,6 +9,6 @@ metadata:
 spec:
   containers:
   - name: task-tracker-app
-    image: sid261993/task-tracker-app:v3 
+    image: sid261993/task-tracker-app:v4 
     ports:
       - containerPort: 8080
